@@ -7,5 +7,5 @@ Hier vind je de links naar de volgende producten:
 - [Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
 - [Versiebeheer conventies van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Gitflow)
 - [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
-- [Agile planning](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Agile-Planning)
+- [Agile planning](https://trello.com/b/ClXUQcaU/proef-proeve)
 - [Test footage](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Testfootage)
