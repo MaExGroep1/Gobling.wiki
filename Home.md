@@ -2,7 +2,7 @@
 Hier vind je de links naar de volgende producten:
 
 done
-- [Agile planning](https://trello.com/b/ClXUQcaU/proef-proeve)
+- [Agile planning](https://github.com/stenkristel/ProefProeveGroep1/wiki/Agile-Planning)
 
 to do
 - [Functioneel Ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Functioneel-Ontwerp)
