@@ -11,4 +11,4 @@ to do
 - [Pipeline van het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Pipeline)
 - [Versiebeheer conventies van het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Gitflow)
 - [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
-- [Test footage](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Testfootage)
+- [Test footage](https://github.com/stenkristel/ProefProeveGroep1/wiki/Testfootage)
