@@ -14,7 +14,7 @@ Dev Voorbeeld:
 Art Voorbeeld:
 ```model[NPCMesh]: Adds the goblin customer model```
 
-Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er atlijd eentje uit uit deze lijst:
+Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er altijd eentje uit deze lijst:
 | Type  | Desription |
 | ------------- | ------------- |
 | feature  | A new feature  |
