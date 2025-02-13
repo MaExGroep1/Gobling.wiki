@@ -20,7 +20,7 @@ Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er atli
 | feature  | A new feature  |
 | fix  | A bug fix  |
 | docs | Documentation only changes  |
-|  style | Changes that do not affect the meaning of the code (white-space, formatting|
+|  style | Changes that do not affect the meaning of the code (white-space, formatting)|
 |  refactor | A code change that neither fixes a bug nor adds a feature  |
 |  test | Adding missing tests or correcting existing ones  |
 |  perf |  A code change that improves performance |
