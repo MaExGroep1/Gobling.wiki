@@ -2,7 +2,7 @@ Hoe werken jullie met git? Wat voor conventions houden jullie aan voor naamgevin
 
 etc...
 
-#Gitflow
+# Gitflow
 
 ## commit conventions
 Commit format:
