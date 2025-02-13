@@ -9,6 +9,6 @@ to do
 - [Technisch ontwerp van de game](https://github.com/stenkristel/ProefProeveGroep1/wiki/Technisch-Ontwerp)
 - [Code Conventions voor het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Code-Conventions)
 - [Pipeline van het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Pipeline)
-- [Versiebeheer conventies van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Gitflow)
+- [Versiebeheer conventies van het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Gitflow)
 - [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
 - [Test footage](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Testfootage)
