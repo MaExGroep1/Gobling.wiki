@@ -15,6 +15,30 @@ Art Voorbeeld:
 ```model[NPCMesh]: Adds the goblin customer model```
 
 Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er atlijd eentje uit uit deze lijst:
+| Type  | Desription |
+| ------------- | ------------- |
+| feature  | A new feature  |
+| fix  | A bug fix  |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+Types
+- feature:  A new feature.
+- fix:   A bug fix.
+docs Documentation only changes.
+style hanges that do not affect the meaning of the code (white-space, formatting,
+refactor A code change that neither fixes a bug nor adds a feature.
+test Adding missing tests or correcting existing ones.
+chore Changes to the build process or auxiliary tools and libraries such as docume
+perf A code change that improves performance.
+ci Changes to your CI configuration files and scripts.
+build Changes that affect the build system or external dependencies (example scope
+temp Temporary commit that won't be included in your CHANGELOG
 
 Scope: dit gaat over wat je hebt toegevoegd of veranderd, dit is eigenlijk bijna altijd ook de naam van je branch.
 
