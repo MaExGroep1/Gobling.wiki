@@ -1,4 +1,5 @@
 Omschrijf hier zoveel mogelijk code conventions met voorbeelden:
+Houd je bij het ontwikkelen ook aan de conventions. De beoordelaars willen niet aan de code kunnen zien wie wat heeft geprogrammeerd.
 
 ```
 Types and namespaces - UpperCamelCase
@@ -22,5 +23,3 @@ Enum members - UpperCamelCase
 Local functions - UpperCamelCase
 Unity serialized field - lowerCamelCase
 ```
-
-Houd je bij het ontwikkelen ook aan de conventions. De beoordelaars willen niet aan de code kunnen zien wie wat heeft geprogrammeerd.
