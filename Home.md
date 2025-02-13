@@ -5,7 +5,7 @@ done
 - [Agile planning](https://github.com/stenkristel/ProefProeveGroep1/wiki/Agile-Planning)
 
 to do
-- [Functioneel Ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Functioneel-Ontwerp)
+- [Functioneel Ontwerp van de game](https://github.com/stenkristel/ProefProeveGroep1/wiki/_new)
 - [Technisch ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Technisch-Ontwerp)
 - [Code Conventions voor het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Code-Conventions)
 - [Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
