@@ -4,7 +4,15 @@ etc...
 
 # Gitflow
 
+## branches
+We gebruiken drie verschillende soorten branches
+-  ``` main ``` De laatste gemergde versie van het project
+- ``` /feature ``` Branches die gemaakt zijn voor userstories
+- ``` /hotfix ``` Branches voor kleine veranderingen, voornamelijk voor bug fixes
+
 ## commit conventions
+Commits worden altijd in het engels geschreven
+
 Commit format:
 ```<type>[scope]: <subject>```
 
@@ -40,3 +48,8 @@ Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er alti
 Scope: dit gaat over wat je hebt toegevoegd of veranderd, dit is eigenlijk bijna altijd ook de naam van je branch.
 
 Subject: dit is de uitleg van wat je specfiek gedaan hebt. Dit moet altijd in de tegenwoordige tijd staan. Schrijf hier wat de commit doet, dus NIET wat JIJ hebt gedaan.
+
+## Pull requests
+Zodra er een feature klaar is, wordt er een pull request voor gemaakt.
+De code wordt dan nagekeken door een willekeurige dev.
+De branch mag alleen approved en gemerged naar main worden door Sten, die checkt op het laatst of alles volgens de conventies zijn en of er merge conlficts zijn.
