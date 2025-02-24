@@ -51,5 +51,5 @@ Art Voorbeeld:
 
 ## Pull requests
 Zodra er een feature klaar is, wordt er een pull request voor gemaakt.
-De code wordt dan nagekeken door een willekeurige dev.
+De changes worden daarna nagekeken en gecheked door een willekeurig persoon.
 De branch mag alleen approved en gemerged naar main worden door Sten, die checkt op het laatst of alles volgens de conventies zijn en of er merge conlficts zijn.
