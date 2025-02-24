@@ -45,9 +45,9 @@ Type: dit is de type verandering of toevoeging die je gamaakt hebt, kies er alti
 | scene | Placing or modifying objects in the scene |
 | concept | Adding or updating concept art |
 
-Scope: dit gaat over wat je hebt toegevoegd of veranderd, dit is eigenlijk bijna altijd ook de naam van je branch.
+**Scope:** dit gaat over wat je hebt toegevoegd of veranderd, dit is eigenlijk bijna altijd ook de naam van je branch.
 
-Subject: dit is de uitleg van wat je specfiek gedaan hebt. Dit moet altijd in de tegenwoordige tijd staan. Schrijf hier wat de commit doet, dus NIET wat JIJ hebt gedaan.
+**Subject:** dit is de uitleg van wat je specfiek gedaan hebt. Dit moet altijd in de tegenwoordige tijd staan. Schrijf hier wat de commit doet, dus NIET wat JIJ hebt gedaan.
 
 ## Pull requests
 Zodra er een feature klaar is, wordt er een pull request voor gemaakt.
