@@ -32,6 +32,7 @@ Art Voorbeeld:
 |  refactor | A code change that neither fixes a bug nor adds a feature  |
 |  test | Adding missing tests or correcting existing ones  |
 |  perf |  A code change that improves performance |
+|  comment |  A code change that only adds or changes comments |
 |  chore |  any other changes |
 | model  | Adding or modifying 3D models  |
 | texture  | Creating or updating textures  |
