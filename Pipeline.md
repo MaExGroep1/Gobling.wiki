@@ -17,5 +17,8 @@
 User Stories
 
 Formatting: Als [Persoon] wil ik dat [Algemene user story] omdat [goede reden om een userstory te hebben]
+Nummer een Userstory altijd na het laatste Bijv: laatste US is US 20 dan maak jij US 21 het maakt niet uit wat ervoor komt
 
+Wanneer een Userstory gekozen word door iemand om er aan te werken maak de gebruiker een To Do list in de Userstory
+![image](https://github.com/user-attachments/assets/bc41eaa9-29bb-40e7-b24a-6229bc3cf525)
 
