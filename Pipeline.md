@@ -11,3 +11,11 @@
   - Als dit goed is en alle to-do's zijn klaar dan wordt er een pull request gemaakt.
   - Dan wordt de code en conventies nagekeken door een willekurige dev.
   - Zodra de code goedgekeurd is, dan merged Sten het met de main branch
+
+## Trello Conventions
+
+User Stories
+
+Formatting: Als [Persoon] wil ik dat [Algemene user story] omdat [goede reden om een userstory te hebben]
+
+
