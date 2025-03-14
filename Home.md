@@ -3,7 +3,7 @@ Hier vind je de links naar de volgende producten:
 
 done
 - [Agile planning](https://github.com/stenkristel/ProefProeveGroep1/wiki/Agile-Planning)
-- [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
+- [Notulen](https://github.com/stenkristel/ProefProeveGroep1/wiki/Notulen)
 - [GitFlow](https://github.com/stenkristel/ProefProeveGroep1/wiki/Gitflow)
 - [Code Conventions voor het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Code-Conventions)
 - [Pipeline van het project](https://github.com/stenkristel/ProefProeveGroep1/wiki/Pipeline)
